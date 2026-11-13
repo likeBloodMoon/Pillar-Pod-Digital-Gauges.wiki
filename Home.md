@@ -1,10 +1,12 @@
-<img src="https://raw.githubusercontent.com/likeBloodMoon/Pillar-Pod-Digital-Gauges/main/docs/cluster-race-dash.jpg" alt="Digital cluster on the Covet's race dashboard" width="100%">
+<p align="center"><img src="https://raw.githubusercontent.com/likeBloodMoon/Pillar-Pod-Digital-Gauges/main/docs/icon.png" alt="Pillar Pod Digital Gauges icon" width="160"></p>
 
 # Pillar Pod Digital Gauges
 
 Digital gauges for **BeamNG.drive**: round gauges on the A-pillar or roll cage, a pillar-mounted multi-function display, and a full digital instrument cluster that replaces the car's own gauges.
 
 **[⬇ Download the latest version](https://github.com/likeBloodMoon/Pillar-Pod-Digital-Gauges/releases/latest)** · [Source code](https://github.com/likeBloodMoon/Pillar-Pod-Digital-Gauges) · [Report a problem](https://github.com/likeBloodMoon/Pillar-Pod-Digital-Gauges/issues)
+
+<img src="https://raw.githubusercontent.com/likeBloodMoon/Pillar-Pod-Digital-Gauges/main/docs/cluster-race-dash.jpg" alt="Digital cluster on the Covet's race dashboard" width="100%">
 
 ---
 
